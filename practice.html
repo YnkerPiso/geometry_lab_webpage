@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="hy">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>GeometryLab — Քննության մարզում</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="site-header-row">
+      <a class="brand-link" href="index.html"><span class="brand-symbol">△</span><span>GeometryLab</span></a>
+      <nav class="site-nav" aria-label="Main navigation"><a href="index.html" class="">Գլխավոր</a><a href="formulas.html" class="">Բանաձևեր</a><a href="visuals.html" class="">Պատկերներ</a><a href="games.html" class="">Խաղեր</a><a href="practice.html" class="active">Մարզում</a><a href="mistakes.html" class="">Սխալներ</a><a href="connections.html" class="">Կապեր</a><a href="progress.html" class="">Progress</a><a href="cheatsheets.html" class="">Cheat sheets</a><a href="guide.html" class="">Ուղեցույց</a></nav>
+      <div class="site-actions">
+        <button id="themeBtn" type="button">🌙 Dark</button>
+        <button id="resetStatsBtn" type="button">Reset stats</button>
+      </div>
+    </div>
+  </header>
+  <main class="app-shell">
+    <section class="page-intro">
+      <h1>Քննության մարզում</h1>
+      <p>Այստեղ բեռնված են քո 6 CSV-ներից գտած geometry հարցերը․ MCQ, կարճ պատասխան, պնդումների փունջ, ֆիլտրեր և «Լուծում» button։</p>
+    </section>
+<section class="panel" id="exam">
+<div class="section-heading">
+<div>
+<p class="eyebrow">Step 8 • real CSV practice + solutions</p>
+<h2>Քննության մարզում քո app-ի հարցերով</h2>
+</div>
+<p>Այս բաժինը օգտագործում է քո ուղարկած 6 CSV-ներից ընտրված geometry հարցերը։ Ամեն հարց ունի source, ճիշտ պատասխան և «Լուծում» կոճակ։ Եթե CSV-ի OCR-ը վնասված է, լուծման վահանակը ցույց կտա նաև source-ը ու համապատասխան բանաձևերը, որպեսզի հեշտ գտնես ու ուղղես։</p>
+</div>
+<div aria-label="Exam practice filters and stats" class="exam-dashboard">
+<label class="game-select-label">Խումբ
+          <select id="examGroupFilter">
+<option value="all">Բոլորը</option>
+<option value="A">Group A CSVs</option>
+<option value="B">Group B CSVs</option>
+</select>
+</label>
+<label class="game-select-label">Թեմա
+          <select id="examTopicFilter">
+<option value="all">Բոլոր geometry թեմաները</option>
+<option value="plane">Plane geometry</option>
+<option value="solid">Solid geometry</option>
+<option value="coordinate">Coordinate / vectors</option>
+<option value="triangles">Եռանկյուններ</option>
+<option value="quadrilaterals">Քառանկյուններ</option>
+<option value="circle">Շրջան</option>
+<option value="vectors">Վեկտորներ</option>
+</select>
+</label>
+<label class="game-select-label">Տիպ
+          <select id="examTypeFilter">
+<option value="all">Բոլորը</option>
+<option value="mcq">MCQ</option>
+<option value="short">Կարճ պատասխան</option>
+<option value="bundle">Պնդումների փունջ</option>
+</select>
+</label>
+<label class="game-select-label exam-search-label">Որոնում
+          <input autocomplete="off" id="examSearch" placeholder="օր․ եռանկյուն, շառավիղ, վեկտոր..." type="search"/>
+</label>
+<button class="primary-button" id="newExamRoundBtn" type="button">Նոր խառը մարզում</button>
+</div>
+<div aria-live="polite" class="game-stats-row" id="examPracticeStats"></div>
+<article aria-label="Geometry exam practice question" class="exam-practice-card">
+<div class="question-meta-row">
+<span class="question-topic-badge" id="examTopicBadge">—</span>
+<span class="question-topic-badge muted-badge" id="examTypeBadge">—</span>
+<span class="question-progress" id="examProgress">—</span>
+</div>
+<div class="exam-source-line" id="examSourceLine">—</div>
+<div class="exam-question-text" id="examQuestion">—</div>
+<div class="exam-image-note" id="examImageNote"></div>
+<div class="exam-answer-area" id="examAnswerArea"></div>
+<div class="game-button-row">
+<button class="primary-button" id="checkExamAnswerBtn" type="button">Ստուգել</button>
+<button id="showExamAnswerBtn" type="button">Ցույց տալ</button>
+<button id="showExamSolutionBtn" type="button">Լուծում</button>
+<button id="nextExamQuestionBtn" type="button">Հաջորդ</button>
+</div>
+<div aria-live="polite" class="formula-feedback" id="examFeedback"></div>
+<div aria-live="polite" class="exam-solution-panel" id="examSolutionPanel"></div>
+</article>
+<details class="exam-summary-details" open="">
+<summary>CSV source groups and counts</summary>
+<div class="exam-source-list" id="examSourceList"></div>
+</details>
+</section>
+  </main>
+  <div class="toast" id="toast">Պատրաստ է</div>
+  <script src="data/geometry-data.js"></script>
+  <script src="data/geometry-practice.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

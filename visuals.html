@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="hy">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>GeometryLab — Պատկերներ</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="site-header-row">
+      <a class="brand-link" href="index.html"><span class="brand-symbol">△</span><span>GeometryLab</span></a>
+      <nav class="site-nav" aria-label="Main navigation"><a href="index.html" class="">Գլխավոր</a><a href="formulas.html" class="">Բանաձևեր</a><a href="visuals.html" class="active">Պատկերներ</a><a href="games.html" class="">Խաղեր</a><a href="practice.html" class="">Մարզում</a><a href="mistakes.html" class="">Սխալներ</a><a href="connections.html" class="">Կապեր</a><a href="progress.html" class="">Progress</a><a href="cheatsheets.html" class="">Cheat sheets</a><a href="guide.html" class="">Ուղեցույց</a></nav>
+      <div class="site-actions">
+        <button id="themeBtn" type="button">🌙 Dark</button>
+        <button id="resetStatsBtn" type="button">Reset stats</button>
+      </div>
+    </div>
+  </header>
+  <main class="app-shell">
+    <section class="page-intro">
+      <h1>Ինտերակտիվ պատկերներ</h1>
+      <p>Սա էջի ամենակարևոր մասն է․ պատկերները ոչ թե նկար են, այլ աշխատող SVG-ներ։ Քաշիր կետերը կամ փոխիր slider-ները և արժեքները կփոխվեն live։</p>
+    </section>
+<section class="panel" id="visuals">
+<div class="section-heading">
+<div>
+<p class="eyebrow">Step 3–4 interactive SVG</p>
+<h2>Դինամիկ պատկերներ</h2>
+</div>
+<p>Այստեղ բանաձևը երևում է հենց պատկերում․ շարժիր կետերը կամ slider-ները, և երկարությունները, մակերեսները ու հավասարումները թարմացվում են։</p>
+</div>
+<div aria-label="Interactive visual chooser" class="visual-tabs">
+<button class="visual-tab active" data-visual="triangleVisual" type="button">Եռանկյուն</button>
+<button class="visual-tab" data-visual="circleVisual" type="button">Շրջան / սեկտոր</button>
+<button class="visual-tab" data-visual="coordinateVisual" type="button">Կոորդինատներ</button>
+<button class="visual-tab" data-visual="quadrilateralVisual" type="button">Քառանկյուններ</button>
+<button class="visual-tab" data-visual="solidVisual" type="button">3D մարմիններ</button>
+<button class="visual-tab" data-visual="vectorVisual" type="button">Վեկտորներ</button>
+</div>
+<div class="visual-stage active" id="triangleVisual">
+<div class="visual-card visual-canvas-card">
+<div class="visual-card-head">
+<div>
+<h3>Եռանկյուն․ կողմեր, բարձրություն, մակերես</h3>
+<p>Քաշիր A, B, C կետերը։ Էջը կհաշվի կողմերը, պարագիծը, մակերեսը, բարձրությունը և անկյունները։</p>
+</div>
+<button id="resetTriangleBtn" type="button">Reset triangle</button>
+</div>
+<svg aria-label="Interactive triangle visual" class="interactive-svg" id="triangleSvg" viewbox="0 0 640 430">
+<defs>
+<filter height="160%" id="softGlow" width="160%" x="-30%" y="-30%">
+<fedropshadow dx="0" dy="10" flood-color="#7f42c7" flood-opacity="0.18" stddeviation="8"></fedropshadow>
+</filter>
+</defs>
+<rect class="svg-bg" height="430" rx="26" width="640" x="0" y="0"></rect>
+<line class="svg-helper-dashed" id="triAltitude" x1="0" x2="0" y1="0" y2="0"></line>
+<path class="shape-fill" d="" id="trianglePath"></path>
+<line class="shape-edge" id="sideAB" x1="0" x2="0" y1="0" y2="0"></line>
+<line class="shape-edge" id="sideBC" x1="0" x2="0" y1="0" y2="0"></line>
+<line class="shape-edge" id="sideCA" x1="0" x2="0" y1="0" y2="0"></line>
+<circle class="foot-point" cx="0" cy="0" id="altFoot" r="5"></circle>
+<text class="svg-note" id="sideABLabel" x="0" y="0"></text>
+<text class="svg-note" id="sideBCLabel" x="0" y="0"></text>
+<text class="svg-note" id="sideCALabel" x="0" y="0"></text>
+<text class="svg-note accent" id="heightLabel" x="0" y="0">h</text>
+<g class="draggable-point" data-point="A"><circle r="13"></circle><text y="-21">A</text></g>
+<g class="draggable-point" data-point="B"><circle r="13"></circle><text y="-21">B</text></g>
+<g class="draggable-point" data-point="C"><circle r="13"></circle><text y="-21">C</text></g>
+</svg>
+</div>
+<div class="visual-info-grid">
+<div class="live-pill"><b>AB</b><span id="triAB">—</span></div>
+<div class="live-pill"><b>BC հիմք</b><span id="triBC">—</span></div>
+<div class="live-pill"><b>CA</b><span id="triCA">—</span></div>
+<div class="live-pill"><b>h դեպի BC</b><span id="triH">—</span></div>
+<div class="live-pill strong"><b>S = a·h/2</b><span id="triArea">—</span></div>
+<div class="live-pill strong"><b>P = a+b+c</b><span id="triPerimeter">—</span></div>
+<div class="live-pill"><b>∠A</b><span id="triAngleA">—</span></div>
+<div class="live-pill"><b>∠B</b><span id="triAngleB">—</span></div>
+<div class="live-pill"><b>∠C</b><span id="triAngleC">—</span></div>
+</div>
+</div>
+<div class="visual-stage" id="circleVisual">
+<div class="visual-card visual-canvas-card">
+<div class="visual-card-head">
+<div>
+<h3>Շրջան․ շառավիղ, աղեղ, սեկտոր</h3>
+<p>Փոխիր r և α արժեքները։ Կտեսնես՝ ինչպես են փոխվում C, S, աղեղի երկարությունը և սեկտորի մակերեսը։</p>
+</div>
+</div>
+<div class="range-grid">
+<label>r = <output id="circleROut">6</output><input id="circleR" max="10" min="2" step="1" type="range" value="6"/></label>
+<label>α = <output id="circleAngleOut">90°</output><input id="circleAngle" max="345" min="15" step="15" type="range" value="90"/></label>
+</div>
+<svg aria-label="Interactive circle and sector visual" class="interactive-svg" id="circleSvg" viewbox="0 0 640 430">
+<rect class="svg-bg" height="430" rx="26" width="640" x="0" y="0"></rect>
+<circle class="circle-main" cx="320" cy="215" id="circleMain" r="120"></circle>
+<path class="sector-fill" d="" id="sectorPath"></path>
+<path class="arc-line" d="" id="arcPath"></path>
+<line class="shape-edge" id="radiusLine1" x1="320" x2="440" y1="215" y2="215"></line>
+<line class="shape-edge" id="radiusLine2" x1="320" x2="320" y1="215" y2="95"></line>
+<line class="svg-helper-dashed" id="chordLine" x1="440" x2="320" y1="215" y2="95"></line>
+<circle class="foot-point" cx="320" cy="215" r="5"></circle>
+<text class="svg-note" x="334" y="205">O</text>
+<text class="svg-note" id="radiusLabel" x="375" y="204">r</text>
+<text class="svg-note accent" id="angleText" x="350" y="250">α</text>
+<text class="svg-note" id="arcText" x="420" y="120">arc</text>
+<text class="svg-note" id="sectorText" x="318" y="145">sector</text>
+</svg>
+</div>
+<div class="visual-info-grid">
+<div class="live-pill"><b>Տրամագիծ</b><span id="circleDVal">—</span></div>
+<div class="live-pill"><b>C = 2πr</b><span id="circleCVal">—</span></div>
+<div class="live-pill"><b>S = πr²</b><span id="circleSVal">—</span></div>
+<div class="live-pill"><b>Աղեղ</b><span id="circleArcVal">—</span></div>
+<div class="live-pill strong"><b>Սեկտոր</b><span id="circleSectorVal">—</span></div>
+<div class="formula-hint">Եթե α-ն աստիճաններով է, ապա <b>աղեղ = 2πr·α/360°</b>, իսկ <b>սեկտոր = πr²·α/360°</b>։</div>
+</div>
+</div>
+<div class="visual-stage" id="coordinateVisual">
+<div class="visual-card visual-canvas-card">
+<div class="visual-card-head">
+<div>
+<h3>Կոորդինատներ․ հեռավորություն, միջնակետ, ուղղի հավասարում</h3>
+<p>Քաշիր A և B կետերը ցանցի վրա։ Արժեքները կթարմացվեն ըստ կոորդինատային բանաձևերի։</p>
+</div>
+<button id="resetCoordinateBtn" type="button">Reset points</button>
+</div>
+<svg aria-label="Interactive coordinate plane visual" class="interactive-svg coordinate-svg" id="coordinateSvg" viewbox="0 0 640 430">
+<rect class="svg-bg" height="430" rx="26" width="640" x="0" y="0"></rect>
+<g id="coordGrid"></g>
+<line class="shape-edge" id="coordLine" x1="0" x2="0" y1="0" y2="0"></line>
+<circle class="foot-point" cx="0" cy="0" id="midPoint" r="6"></circle>
+<text class="svg-note accent" id="midLabel" x="0" y="0">M</text>
+<g class="coord-point draggable-point" data-coord-point="A"><circle r="13"></circle><text y="-21">A</text></g>
+<g class="coord-point draggable-point" data-coord-point="B"><circle r="13"></circle><text y="-21">B</text></g>
+</svg>
+</div>
+<div class="visual-info-grid">
+<div class="live-pill"><b>A(x₁,y₁)</b><span id="coordA">—</span></div>
+<div class="live-pill"><b>B(x₂,y₂)</b><span id="coordB">—</span></div>
+<div class="live-pill strong"><b>AB</b><span id="coordDistance">—</span></div>
+<div class="live-pill"><b>M միջնակետ</b><span id="coordMidpoint">—</span></div>
+<div class="live-pill"><b>k թեքություն</b><span id="coordSlope">—</span></div>
+<div class="live-pill strong"><b>Ուղիղ</b><span id="coordEquation">—</span></div>
+<div class="formula-hint">Օգտագործվող բանաձևեր․ <b>AB = √((x₂−x₁)²+(y₂−y₁)²)</b>, <b>M((x₁+x₂)/2,(y₁+y₂)/2)</b>, <b>k=(y₂−y₁)/(x₂−x₁)</b>։</div>
+</div>
+</div>
+<div class="visual-stage" id="quadrilateralVisual">
+<div class="visual-card visual-canvas-card">
+<div class="visual-card-head">
+<div>
+<h3>Քառանկյուններ․ մակերես, պարագիծ, անկյուն/բարձրություն</h3>
+<p>Ընտրիր տեսակը և փոխիր չափերը։ Նկարը ցույց է տալիս՝ որ չափն է a, b, h, և ինչ բանաձև է օգտագործվում։</p>
+</div>
+</div>
+<div class="control-grid">
+<label>Տեսակ<select id="quadType">
+<option value="rectangle">Ուղղանկյուն</option>
+<option value="square">Քառակուսի</option>
+<option value="parallelogram">Զուգահեռագիծ</option>
+<option value="rhombus">Շեղանկյուն</option>
+<option value="trapezoid">Սեղան</option>
+</select></label>
+<label>a = <output id="quadAOut">8</output><input id="quadA" max="14" min="3" step="1" type="range" value="8"/></label>
+<label>b = <output id="quadBOut">5</output><input id="quadB" max="12" min="2" step="1" type="range" value="5"/></label>
+<label>h = <output id="quadHOut">4</output><input id="quadH" max="9" min="2" step="1" type="range" value="4"/></label>
+</div>
+<svg aria-label="Interactive quadrilateral visual" class="interactive-svg" id="quadSvg" viewbox="0 0 640 430">
+<rect class="svg-bg" height="430" rx="26" width="640" x="0" y="0"></rect>
+<line class="svg-helper-dashed" id="quadHeightLine" x1="0" x2="0" y1="0" y2="0"></line>
+<path class="shape-fill quad-fill" d="" id="quadPath"></path>
+<polyline class="shape-edge" id="quadOutline" points=""></polyline>
+<line class="svg-helper-dashed muted-helper" id="quadDiag1" x1="0" x2="0" y1="0" y2="0"></line>
+<line class="svg-helper-dashed muted-helper" id="quadDiag2" x1="0" x2="0" y1="0" y2="0"></line>
+<text class="svg-note" id="quadALabel" x="0" y="0">a</text>
+<text class="svg-note" id="quadBLabel" x="0" y="0">b</text>
+<text class="svg-note accent" id="quadHLabel" x="0" y="0">h</text>
+<text class="svg-note big-note" id="quadNameLabel" x="34" y="62">Ուղղանկյուն</text>
+</svg>
+</div>
+<div class="visual-info-grid">
+<div class="live-pill"><b>Ֆիգուր</b><span id="quadName">—</span></div>
+<div class="live-pill"><b>Բանաձև</b><span id="quadFormula">—</span></div>
+<div class="live-pill strong"><b>Մակերես S</b><span id="quadArea">—</span></div>
+<div class="live-pill strong"><b>Պարագիծ P</b><span id="quadPerimeter">—</span></div>
+<div class="live-pill"><b>Անկյունագիծ/միջին</b><span id="quadExtra">—</span></div>
+<div class="formula-hint" id="quadHint">Քառակուսի/ուղղանկյունում օգտագործում ենք ուղղանկյուն կողմեր, իսկ զուգահեռագծում և սեղանում շատ կարևոր է բարձրությունը h։</div>
+</div>
+</div>
+<div class="visual-stage" id="solidVisual">
+<div class="visual-card visual-canvas-card">
+<div class="visual-card-head">
+<div>
+<h3>Տարածաչափություն․ ծավալ և մակերևույթ</h3>
+<p>Ընտրիր մարմինը։ Սլայդերներով փոխիր չափերը, իսկ էջը կհաշվի ծավալի և մակերևույթի հիմնական բանաձևերը։</p>
+</div>
+</div>
+<div class="control-grid">
+<label>Մարմին<select id="solidType">
+<option value="cube">Խորանարդ</option>
+<option value="cuboid">Ուղղանկյունանիստ</option>
+<option value="cylinder">Գլան</option>
+<option value="cone">Կոն</option>
+<option value="pyramid">Քառակուսի բուրգ</option>
+<option value="sphere">Գունդ</option>
+</select></label>
+<label>a/r = <output id="solidAOut">5</output><input id="solidA" max="10" min="2" step="1" type="range" value="5"/></label>
+<label>b = <output id="solidBOut">4</output><input id="solidB" max="10" min="2" step="1" type="range" value="4"/></label>
+<label>h = <output id="solidHOut">7</output><input id="solidH" max="12" min="2" step="1" type="range" value="7"/></label>
+</div>
+<svg aria-label="Interactive solid geometry visual" class="interactive-svg" id="solidSvg" viewbox="0 0 640 430">
+<rect class="svg-bg" height="430" rx="26" width="640" x="0" y="0"></rect>
+<g id="solidDrawing"></g>
+</svg>
+</div>
+<div class="visual-info-grid">
+<div class="live-pill"><b>Մարմին</b><span id="solidName">—</span></div>
+<div class="live-pill"><b>Օգտակար չափ</b><span id="solidExtra">—</span></div>
+<div class="live-pill strong"><b>Ծավալ V</b><span id="solidVolume">—</span></div>
+<div class="live-pill strong"><b>Մակերևույթ S</b><span id="solidSurface">—</span></div>
+<div class="formula-hint" id="solidHint">Ծավալների մեծ մասը հիշվում է որպես «հիմքի մակերես × բարձրություն»։ Բուրգի և կոնի համար բաժանում ենք 3-ի։</div>
+</div>
+</div>
+<div class="visual-stage" id="vectorVisual">
+<div class="visual-card visual-canvas-card">
+<div class="visual-card-head">
+<div>
+<h3>Վեկտորներ․ երկարություն, սկալյար արտադրյալ, անկյուն</h3>
+<p>Քաշիր a և b վեկտորների ծայրերը։ Կտեսնես վեկտորի կոորդինատները, երկարությունը, a·b և անկյունը։</p>
+</div>
+<button id="resetVectorBtn" type="button">Reset vectors</button>
+</div>
+<svg aria-label="Interactive vector visual" class="interactive-svg coordinate-svg" id="vectorSvg" viewbox="0 0 640 430">
+<defs>
+<marker id="arrowPurple" markerheight="8" markerwidth="8" orient="auto-start-reverse" refx="8" refy="5" viewbox="0 0 10 10"><path d="M 0 0 L 10 5 L 0 10 z" fill="var(--purple)"></path></marker>
+<marker id="arrowCyan" markerheight="8" markerwidth="8" orient="auto-start-reverse" refx="8" refy="5" viewbox="0 0 10 10"><path d="M 0 0 L 10 5 L 0 10 z" fill="var(--cyan)"></path></marker>
+</defs>
+<rect class="svg-bg" height="430" rx="26" width="640" x="0" y="0"></rect>
+<g id="vectorGrid"></g>
+<path class="arc-line thin-arc" d="" id="vectorAngleArc"></path>
+<line class="vector-line-a" id="vectorAline" x1="0" x2="0" y1="0" y2="0"></line>
+<line class="vector-line-b" id="vectorBline" x1="0" x2="0" y1="0" y2="0"></line>
+<circle class="foot-point" cx="0" cy="0" id="vectorOriginDot" r="5"></circle>
+<text class="svg-note" id="vectorALabel" x="0" y="0">a</text>
+<text class="svg-note accent" id="vectorBLabel" x="0" y="0">b</text>
+<g class="coord-point draggable-point" data-vector-point="A"><circle r="13"></circle><text y="-21">a</text></g>
+<g class="coord-point draggable-point" data-vector-point="B"><circle r="13"></circle><text y="-21">b</text></g>
+</svg>
+</div>
+<div class="visual-info-grid">
+<div class="live-pill"><b>a = (x₁,y₁)</b><span id="vectorAVal">—</span></div>
+<div class="live-pill"><b>b = (x₂,y₂)</b><span id="vectorBVal">—</span></div>
+<div class="live-pill"><b>|a|</b><span id="vectorLenA">—</span></div>
+<div class="live-pill"><b>|b|</b><span id="vectorLenB">—</span></div>
+<div class="live-pill strong"><b>a · b</b><span id="vectorDot">—</span></div>
+<div class="live-pill strong"><b>∠(a,b)</b><span id="vectorAngle">—</span></div>
+<div class="formula-hint">Օգտագործվող բանաձևեր․ <b>|a|=√(x²+y²)</b>, <b>a·b=x₁x₂+y₁y₂</b>, <b>cosφ=(a·b)/(|a||b|)</b>։</div>
+</div>
+</div>
+</section>
+  
+<section class="panel" id="advancedVisuals">
+  <div class="section-head"><div><span class="eyebrow">More exam visuals</span><h2>Լրացուցիչ ինտերակտիվ պատկերներ</h2></div><p>Սրանք հաճախ հանդիպող գաղափարներն են՝ նմանություն, Պյութագորաս, կենտրոնական/ներգծյալ անկյուն, շոշափող, միջին գիծ և վեկտորի պրոյեկցիա։</p></div>
+  <div class="advanced-visual-grid">
+    <article class="advanced-visual-card">
+      <h3>Պյութագորաս</h3><p>Փոխիր էջերը և տես ներքնաձիգը։</p>
+      <label>a <input id="pythA" type="range" min="3" max="12" value="6"></label>
+      <label>b <input id="pythB" type="range" min="3" max="12" value="8"></label>
+      <svg viewBox="0 0 260 180" class="mini-svg"><polygon id="pythTri" points="30,150 210,150 30,30" class="mini-shape"/><line x1="30" y1="150" x2="210" y2="150" class="mini-bold"/><line x1="30" y1="150" x2="30" y2="30" class="mini-bold"/><line x1="30" y1="30" x2="210" y2="150" class="mini-accent"/></svg>
+      <div class="live-result" id="pythOut">c = 10</div>
+    </article>
+    <article class="advanced-visual-card">
+      <h3>Նման եռանկյուններ</h3><p>k գործակիցը մեծացնում է բոլոր կողմերը, մակերեսը՝ k²։</p>
+      <label>k <input id="similarK" type="range" min="1" max="4" value="2" step="0.1"></label>
+      <svg viewBox="0 0 300 180" class="mini-svg"><polygon points="25,145 105,145 25,85" class="mini-shape"/><polygon id="similarBig" points="150,145 270,145 150,55" class="mini-shape accent-fill"/></svg>
+      <div class="live-result" id="similarOut">կողմեր ×2, մակերես ×4</div>
+    </article>
+    <article class="advanced-visual-card">
+      <h3>Կենտրոնական և ներգծյալ անկյուն</h3><p>Նույն աղեղի վրա ներգծյալ անկյունը կենտրոնականի կեսն է։</p>
+      <label>central α <input id="circleAngleRel" type="range" min="40" max="160" value="100"></label>
+      <svg viewBox="0 0 260 190" class="mini-svg"><circle cx="130" cy="95" r="70" class="mini-circle"/><line id="centralR1" x1="130" y1="95" x2="200" y2="95" class="mini-bold"/><line id="centralR2" x1="130" y1="95" x2="130" y2="25" class="mini-bold"/><line id="insA" x1="70" y1="145" x2="200" y2="95" class="mini-accent"/><line id="insB" x1="70" y1="145" x2="130" y2="25" class="mini-accent"/></svg>
+      <div class="live-result" id="angleRelOut">ներգծյալ = 50°</div>
+    </article>
+    <article class="advanced-visual-card">
+      <h3>Շոշափող և շառավիղ</h3><p>Շոշափման կետում շառավիղը ուղղահայաց է շոշափողին։</p>
+      <svg viewBox="0 0 260 190" class="mini-svg"><circle cx="130" cy="95" r="60" class="mini-circle"/><line x1="190" y1="30" x2="190" y2="160" class="mini-accent"/><line x1="130" y1="95" x2="190" y2="95" class="mini-bold"/><path d="M178 95 L178 107 L190 107" class="right-mark"/><text x="102" y="90" class="mini-label">r</text><text x="196" y="38" class="mini-label">tangent</text></svg>
+      <div class="live-result">∠(r, tangent) = 90°</div>
+    </article>
+    <article class="advanced-visual-card">
+      <h3>Սեղանի միջին գիծ</h3><p>m = (a+b)/2</p>
+      <label>a <input id="trapA" type="range" min="80" max="170" value="150"></label>
+      <label>b <input id="trapB" type="range" min="40" max="130" value="80"></label>
+      <svg viewBox="0 0 280 180" class="mini-svg"><polygon id="trapShape" points="35,145 245,145 200,55 80,55" class="mini-shape"/><line id="trapMid" x1="65" y1="100" x2="220" y2="100" class="mini-accent"/></svg>
+      <div class="live-result" id="trapOut">m = 115</div>
+    </article>
+    <article class="advanced-visual-card">
+      <h3>Վեկտորի պրոյեկցիա</h3><p>proj = |a|cosφ</p>
+      <label>φ <input id="projAngle" type="range" min="0" max="80" value="45"></label>
+      <svg viewBox="0 0 280 180" class="mini-svg"><line x1="35" y1="140" x2="245" y2="140" class="mini-bold"/><line id="projVec" x1="35" y1="140" x2="180" y2="65" class="mini-accent"/><line id="projDrop" x1="180" y1="65" x2="180" y2="140" class="mini-dash"/><line id="projBase" x1="35" y1="140" x2="180" y2="140" class="mini-accent2"/></svg>
+      <div class="live-result" id="projOut">projection ≈ 7.1</div>
+    </article>
+  </div>
+</section>
+
+  </main>
+  <div class="toast" id="toast">Պատրաստ է</div>
+  <script src="data/geometry-data.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

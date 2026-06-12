@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="hy">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>GeometryLab — Քառանկյուններ</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="site-header-row">
+      <a class="brand-link" href="index.html"><span class="brand-symbol">△</span><span>GeometryLab</span></a>
+      <nav class="site-nav" aria-label="Main navigation"><a href="index.html" class="">Գլխավոր</a><a href="formulas.html" class="">Բանաձևեր</a><a href="visuals.html" class="">Պատկերներ</a><a href="games.html" class="">Խաղեր</a><a href="practice.html" class="">Մարզում</a><a href="mistakes.html" class="">Սխալներ</a><a href="connections.html" class="">Կապեր</a><a href="progress.html" class="">Progress</a><a href="cheatsheets.html" class="">Cheat sheets</a><a href="guide.html" class="active">Ուղեցույց</a></nav>
+      <div class="site-actions"><button id="themeBtn" type="button">🌙 Dark</button><button id="resetStatsBtn" type="button">Reset stats</button></div>
+    </div>
+  </header>
+  <main class="app-shell">
+
+    <section class="page-intro topic-hero">
+      <p class="eyebrow">Topic page</p>
+      <h1>Քառանկյուններ</h1>
+      <p>Քառակուսի, ուղղանկյուն, զուգահեռագիծ, շեղանկյուն, սեղան, անկյունագծեր և մակերեսներ։</p>
+      <div class="topic-action-row"><a class="soft-btn primary-link" href="visuals.html#quadrilateralVisual">Բացել interactive visual</a><a class="soft-btn" href="practice.html?topic=quadrilaterals">Բացել այս թեմայի practice</a><a class="soft-btn" href="games.html">Խաղեր</a></div>
+    </section>
+    <section class="panel topic-layout">
+      <div class="topic-main">
+        <div class="section-head"><div><span class="eyebrow">Theory</span><h2>Ինչ պետք է հասկանալ</h2></div></div>
+        <div class="theory-stack"><div class="theory-box"><span>1</span><p>Քառանկյան ներքին անկյունների գումարը 360° է։</p></div><div class="theory-box"><span>2</span><p>Ուղղանկյան/քառակուսու անկյունագիծը հաճախ գտնում ենք Պյութագորասով։</p></div><div class="theory-box"><span>3</span><p>Սեղանի միջին գիծը հավասար է հիմքերի կիսագումարին։</p></div></div>
+        <div class="section-head compact"><div><span class="eyebrow">Must know</span><h2>Ամենակարևոր բանաձևերը</h2></div></div>
+        <div class="mini-formula-grid"><article class="mini-formula-card"><h3>Քառակուսու մակերես</h3><div class="formula-line">S = a²</div><p>Քառակուսու կողմով մակերես գտնելու համար։</p><details open><summary>Կապ / որտեղից է գալիս</summary><p>Քառակուսին ուղղանկյուն է, որտեղ երկու կողմերն էլ a են․ S=a·a=a²։</p></details></article><article class="mini-formula-card"><h3>Ուղղանկյան մակերես</h3><div class="formula-line">S = ab</div><p>Երբ հայտնի են ուղղանկյան երկարությունը և լայնությունը։</p><details open><summary>Կապ / որտեղից է գալիս</summary><p>Ուղղանկյան մակերեսը միավոր քառակուսիների քանակն է՝ a շարքով և b սյունով։</p></details></article><article class="mini-formula-card"><h3>Զուգահեռագծի մակերես</h3><div class="formula-line">S = ah</div><p>Երբ հայտնի է հիմքը և բարձրությունը։</p><details open><summary>Կապ / որտեղից է գալիս</summary><p>Զուգահեռագիծը կարելի է կտրել և տեղափոխել՝ ստանալով նույն հիմքով և բարձրությամբ ուղղանկյուն։</p></details></article><article class="mini-formula-card"><h3>Սեղանի մակերես</h3><div class="formula-line">S = (a + b)h / 2</div><p>Երբ հայտնի են հիմքերը և բարձրությունը։</p><details open><summary>Կապ / որտեղից է գալիս</summary><p>Սեղանի միջին գիծը m=(a+b)/2 է, իսկ մակերեսը միջին գիծ × բարձրություն։</p></details></article><article class="mini-formula-card"><h3>Շեղանկյան մակերես անկյունագծերով</h3><div class="formula-line">S = d₁d₂ / 2</div><p>Երբ հայտնի են շեղանկյան անկյունագծերը։</p><details open><summary>Կապ / որտեղից է գալիս</summary><p>Շեղանկյան անկյունագծերը բաժանում են այն 4 ուղղանկյուն եռանկյունների, որոնց ընդհանուր մակերեսը d₁d₂/2 է։</p></details></article></div>
+        <div class="section-head compact"><div><span class="eyebrow">Example</span><h2>Լուծված օրինակ</h2></div></div>
+        <article class="solved-example"><b>Սեղան՝ a=12, b=8, h=5։</b><p>S=(12+8)·5/2=50։</p></article>
+      </div>
+      <aside class="topic-side">
+        <div class="side-card"><h3>Common mistakes</h3><div class="mistake-mini"><b>Սեղանի մակերեսում մոռանալ բաժանել 2-ի</b><p>S = (a+b)h/2։</p></div><div class="mistake-mini"><b>Շեղանկյան մակերեսում անկյունագծերը ուղղակի բազմապատկել</b><p>Պետք է d₁d₂/2։</p></div><div class="mistake-mini"><b>Քառակուսու անկյունագիծը գրել 2a</b><p>Ճիշտը d=a√2։</p></div></div>
+        <div class="side-card"><h3>Բոլոր բանաձևերը</h3><p>Այս թեմայում կա <b>12</b> formula card։</p><a class="soft-btn" href="formulas.html">Տեսնել formula library-ում</a></div>
+      </aside>
+    </section>
+    <section class="panel">
+      <div class="section-head"><div><span class="eyebrow">Full formula list</span><h2>Քառանկյուններ — ամբողջ ցուցակը</h2></div><p>Ամեն քարտ ունի նաև կապ/բացատրություն, որպեսզի անգիր սովորելը չլինի կույր։</p></div>
+      <div class="mini-formula-grid dense"><article class="mini-formula-card"><h3>Քառակուսու մակերես</h3><div class="formula-line">S = a²</div><p>Քառակուսու կողմով մակերես գտնելու համար։</p><details open><summary>Կապ / որտեղից է գալիս</summary><p>Քառակուսին ուղղանկյուն է, որտեղ երկու կողմերն էլ a են․ S=a·a=a²։</p></details></article><article class="mini-formula-card"><h3>Քառակուսու պարագիծ</h3><div class="formula-line">P = 4a</div><p>Քառակուսու չորս հավասար կողմերի գումարը։</p><details open><summary>Կապ / որտեղից է գալիս</summary><p>Պարագիծը բոլոր կողմերի գումարն է՝ a+a+a+a=4a։</p></details></article><article class="mini-formula-card"><h3>Քառակուսու անկյունագիծ</h3><div class="formula-line">d = a√2</div><p>Քառակուսու անկյունագիծ գտնելու համար։</p><details open><summary>Կապ / որտեղից է գալիս</summary><p>Անկյունագիծը ստեղծում է ուղղանկյուն հավասարասրուն եռանկյուն․ d²=a²+a²=2a²։</p></details></article><article class="mini-formula-card"><h3>Ուղղանկյան մակերես</h3><div class="formula-line">S = ab</div><p>Երբ հայտնի են ուղղանկյան երկարությունը և լայնությունը։</p><details open><summary>Կապ / որտեղից է գալիս</summary><p>Ուղղանկյան մակերեսը միավոր քառակուսիների քանակն է՝ a շարքով և b սյունով։</p></details></article><article class="mini-formula-card"><h3>Ուղղանկյան պարագիծ</h3><div class="formula-line">P = 2(a + b)</div><p>Երբ հայտնի են ուղղանկյան երկու հարևան կողմերը։</p><details open><summary>Կապ / որտեղից է գալիս</summary><p>Պարագիծը a+b+a+b = 2(a+b)։</p></details></article><article class="mini-formula-card"><h3>Ուղղանկյան անկյունագիծ</h3><div class="formula-line">d² = a² + b²</div><p>Ուղղանկյան անկյունագիծը գտնելու համար։</p><details open><summary>Կապ / որտեղից է գալիս</summary><p>Անկյունագիծը ուղղանկյուն եռանկյան ներքնաձիգն է, ուստի Պյութագորասի թեորեմից։</p></details></article><article class="mini-formula-card"><h3>Զուգահեռագծի մակերես</h3><div class="formula-line">S = ah</div><p>Երբ հայտնի է հիմքը և բարձրությունը։</p><details open><summary>Կապ / որտեղից է գալիս</summary><p>Զուգահեռագիծը կարելի է կտրել և տեղափոխել՝ ստանալով նույն հիմքով և բարձրությամբ ուղղանկյուն։</p></details></article><article class="mini-formula-card"><h3>Զուգահեռագծի մակերես՝ անկյունով</h3><div class="formula-line">S = ab·sinα</div><p>Երբ տրված են երկու կողմ և նրանց միջև ընկած անկյունը։</p><details open><summary>Կապ / որտեղից է գալիս</summary><p>Բարձրությունը h=b·sinα է, իսկ S=a·h։</p></details></article><article class="mini-formula-card"><h3>Շեղանկյան մակերես անկյունագծերով</h3><div class="formula-line">S = d₁d₂ / 2</div><p>Երբ հայտնի են շեղանկյան անկյունագծերը։</p><details open><summary>Կապ / որտեղից է գալիս</summary><p>Շեղանկյան անկյունագծերը բաժանում են այն 4 ուղղանկյուն եռանկյունների, որոնց ընդհանուր մակերեսը d₁d₂/2 է։</p></details></article><article class="mini-formula-card"><h3>Շեղանկյան մակերես՝ կողմով և անկյունով</h3><div class="formula-line">S = a²sinα</div><p>Երբ շեղանկյան կողմը և անկյունը հայտնի են։</p><details open><summary>Կապ / որտեղից է գալիս</summary><p>Շեղանկյունը զուգահեռագիծ է, որտեղ a=b, հետևաբար S=ab sinα = a²sinα։</p></details></article><article class="mini-formula-card"><h3>Սեղանի մակերես</h3><div class="formula-line">S = (a + b)h / 2</div><p>Երբ հայտնի են հիմքերը և բարձրությունը։</p><details open><summary>Կապ / որտեղից է գալիս</summary><p>Սեղանի միջին գիծը m=(a+b)/2 է, իսկ մակերեսը միջին գիծ × բարձրություն։</p></details></article><article class="mini-formula-card"><h3>Սեղանի միջին գիծ</h3><div class="formula-line">m = (a + b) / 2</div><p>Սեղանի միջին գիծ գտնելու համար։</p><details open><summary>Կապ / որտեղից է գալիս</summary><p>Սեղանի միջին գիծը զուգահեռ է հիմքերին և հավասար է դրանց կիսագումարին։</p></details></article></div>
+    </section>
+    
+  </main>
+  <div class="toast" id="toast">Պատրաստ է</div>
+  <script src="data/geometry-data.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

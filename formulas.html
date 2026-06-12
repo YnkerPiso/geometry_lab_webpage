@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="hy">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>GeometryLab — Բանաձևեր</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="site-header-row">
+      <a class="brand-link" href="index.html"><span class="brand-symbol">△</span><span>GeometryLab</span></a>
+      <nav class="site-nav" aria-label="Main navigation"><a href="index.html" class="">Գլխավոր</a><a href="formulas.html" class="active">Բանաձևեր</a><a href="visuals.html" class="">Պատկերներ</a><a href="games.html" class="">Խաղեր</a><a href="practice.html" class="">Մարզում</a><a href="mistakes.html" class="">Սխալներ</a><a href="connections.html" class="">Կապեր</a><a href="progress.html" class="">Progress</a><a href="cheatsheets.html" class="">Cheat sheets</a><a href="guide.html" class="">Ուղեցույց</a></nav>
+      <div class="site-actions">
+        <button id="themeBtn" type="button">🌙 Dark</button>
+        <button id="resetStatsBtn" type="button">Reset stats</button>
+      </div>
+    </div>
+  </header>
+  <main class="app-shell">
+    <section class="page-intro">
+      <h1>Բանաձևերի գրադարան</h1>
+      <p>Բոլոր հիմնական exam բանաձևերը մեկ տեղում․ որոնում, թեմայի ֆիլտր, օրինակ, նշանակումներ և «որտեղից է գալիս» connection։</p>
+    </section>
+<section class="panel" id="formulas">
+<div class="section-heading">
+<div>
+<p class="eyebrow">Step 2 formula database</p>
+<h2>Բանաձևերի բազա + connection</h2>
+</div>
+<p>Այս բաժնում արդեն հավաքված են քննության համար պետքական հիմնական բանաձևերը։ Ամեն քարտ ցույց է տալիս բանաձևը, որտեղից է այն գալիս, երբ է օգտագործվում, և փոքր օրինակ։</p>
+</div>
+<div aria-label="Formula filters" class="formula-toolbar">
+<label class="search-box">
+<span>Որոնել</span>
+<input autocomplete="off" id="formulaSearch" placeholder="օր․ եռանկյուն, շրջան, ծավալ, vector..." type="search"/>
+</label>
+<div class="formula-filter-row" id="formulaFilters"></div>
+</div>
+<div class="formula-stats" id="formulaStats"></div>
+<div class="formula-grid" id="formulaPreview"></div>
+</section>
+  </main>
+  <div class="toast" id="toast">Պատրաստ է</div>
+  <script src="data/geometry-data.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

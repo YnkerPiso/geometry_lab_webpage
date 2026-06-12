@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="hy">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>GeometryLab — Ուղեցույց</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="site-header-row">
+      <a class="brand-link" href="index.html"><span class="brand-symbol">△</span><span>GeometryLab</span></a>
+      <nav class="site-nav" aria-label="Main navigation"><a href="index.html" class="">Գլխավոր</a><a href="formulas.html" class="">Բանաձևեր</a><a href="visuals.html" class="">Պատկերներ</a><a href="games.html" class="">Խաղեր</a><a href="practice.html" class="">Մարզում</a><a href="mistakes.html" class="">Սխալներ</a><a href="connections.html" class="">Կապեր</a><a href="progress.html" class="">Progress</a><a href="cheatsheets.html" class="">Cheat sheets</a><a href="guide.html" class="active">Ուղեցույց</a></nav>
+      <div class="site-actions">
+        <button id="themeBtn" type="button">🌙 Dark</button>
+        <button id="resetStatsBtn" type="button">Reset stats</button>
+      </div>
+    </div>
+  </header>
+  <main class="app-shell">
+    <section class="page-intro">
+      <h1>Ինչպես օգտագործել էջը</h1>
+      <p>Սա սովորելու կարգն է․ սկզբում սովորիր բանաձևերը, հետո տես visual-ը, հետո խաղով ամրացրու, վերջում անցիր exam practice։</p>
+    </section>
+    <section class="panel">
+      <div class="section-head"><div><span class="eyebrow">Order</span><h2>Առաջարկվող քայլեր</h2></div></div>
+      <div class="study-roadmap"><article class="road-step"><b>Եռանկյուններ</b><p>Սկսիր ամենաշատ հանդիպող թեմայից՝ S, P, Պյութագորաս, նմանություն։</p></article>
+<article class="road-step"><b>Քառանկյուններ և շրջան</b><p>Հետո սովորիր մակերեսներ, շրջանագիծ, լար/սեկտոր/անկյուններ։</p></article>
+<article class="road-step"><b>Կոորդինատներ և վեկտորներ</b><p>Դրանից հետո անցիր distance, midpoint, line, dot product։</p></article>
+<article class="road-step"><b>Տարածաչափություն + test</b><p>Վերջում՝ ծավալներ, մակերևույթներ և քննության խառը մարզում։</p></article></div>
+    </section>
+    <section class="panel">
+      <div class="section-head"><div><span class="eyebrow">Topics</span><h2>Հաջորդ փուլում ավելացվող topic pages</h2></div><p>Այս ZIP-ում արդեն կա multi-page կարգավորված կառուցվածքը։ Հաջորդ փուլով կարելի է ստեղծել այս topic էջերը՝ ամեն մեկը իր mini-lesson-ով։</p></div>
+      <div class="topic-page-links"><a class="topic-page-link" href="triangles.html"><b>Եռանկյուններ</b><p>Area, perimeter, Pythagorean theorem, similarity, median, height, bisector։</p></a>
+<a class="topic-page-link" href="quadrilaterals.html"><b>Քառանկյուններ</b><p>Square, rectangle, parallelogram, rhombus, trapezoid։</p></a>
+<a class="topic-page-link" href="circle.html"><b>Շրջանագիծ</b><p>Radius, diameter, chord, arc, sector, central/inscribed angles։</p></a>
+<a class="topic-page-link" href="solid-geometry.html"><b>Տարածաչափություն</b><p>Cube, cuboid, prism, pyramid, cylinder, cone, sphere։</p></a>
+<a class="topic-page-link" href="coordinates.html"><b>Կոորդինատներ</b><p>Distance, midpoint, slope, line/circle equations։</p></a>
+<a class="topic-page-link" href="vectors.html"><b>Վեկտորներ</b><p>Length, coordinates, scalar product, angle between vectors։</p></a></div>
+    </section>
+  </main>
+  <div class="toast" id="toast">Պատրաստ է</div>
+  <script src="data/geometry-data.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="hy">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>GeometryLab — Վեկտորներ</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="site-header-row">
+      <a class="brand-link" href="index.html"><span class="brand-symbol">△</span><span>GeometryLab</span></a>
+      <nav class="site-nav" aria-label="Main navigation"><a href="index.html" class="">Գլխավոր</a><a href="formulas.html" class="">Բանաձևեր</a><a href="visuals.html" class="">Պատկերներ</a><a href="games.html" class="">Խաղեր</a><a href="practice.html" class="">Մարզում</a><a href="mistakes.html" class="">Սխալներ</a><a href="connections.html" class="">Կապեր</a><a href="progress.html" class="">Progress</a><a href="cheatsheets.html" class="">Cheat sheets</a><a href="guide.html" class="active">Ուղեցույց</a></nav>
+      <div class="site-actions"><button id="themeBtn" type="button">🌙 Dark</button><button id="resetStatsBtn" type="button">Reset stats</button></div>
+    </div>
+  </header>
+  <main class="app-shell">
+
+    <section class="page-intro topic-hero">
+      <p class="eyebrow">Topic page</p>
+      <h1>Վեկտորներ</h1>
+      <p>Վեկտորի կոորդինատներ, երկարություն, գումարում, սկալյար արտադրյալ և անկյուն։</p>
+      <div class="topic-action-row"><a class="soft-btn primary-link" href="visuals.html#vectorVisual">Բացել interactive visual</a><a class="soft-btn" href="practice.html?topic=vectors">Բացել այս թեմայի practice</a><a class="soft-btn" href="games.html">Խաղեր</a></div>
+    </section>
+    <section class="panel topic-layout">
+      <div class="topic-main">
+        <div class="section-head"><div><span class="eyebrow">Theory</span><h2>Ինչ պետք է հասկանալ</h2></div></div>
+        <div class="theory-stack"><div class="theory-box"><span>1</span><p>Վեկտորը ունի ուղղություն և երկարություն։</p></div><div class="theory-box"><span>2</span><p>Սկալյար արտադրյալը օգնում է գտնել անկյունը կամ ստուգել ուղղահայացությունը։</p></div><div class="theory-box"><span>3</span><p>Եթե a⃗·b⃗=0, ապա ոչ զրոյական վեկտորները ուղղահայաց են։</p></div></div>
+        <div class="section-head compact"><div><span class="eyebrow">Must know</span><h2>Ամենակարևոր բանաձևերը</h2></div></div>
+        <div class="mini-formula-grid"><article class="mini-formula-card"><h3>Վեկտորի երկարություն</h3><div class="formula-line">|a⃗| = √(x² + y²)</div><p>Վեկտորի մոդուլը գտնելու համար։</p><details open><summary>Կապ / որտեղից է գալիս</summary><p>Վեկտորի x և y բաղադրիչները ուղղանկյուն եռանկյան էջեր են, ուստի Պյութագորասից։</p></details></article><article class="mini-formula-card"><h3>Ուղղահայաց վեկտորներ</h3><div class="formula-line">a⃗·b⃗ = 0</div><p>Վեկտորների ուղղահայացությունը ստուգելու համար։</p><details open><summary>Կապ / որտեղից է գալիս</summary><p>Եթե φ=90°, ապա cos90°=0, հետևաբար a⃗·b⃗=|a⃗||b⃗|·0=0։</p></details></article></div>
+        <div class="section-head compact"><div><span class="eyebrow">Example</span><h2>Լուծված օրինակ</h2></div></div>
+        <article class="solved-example"><b>a=(3,4)։ Գտնել |a|։</b><p>|a|=√(3²+4²)=5։</p></article>
+      </div>
+      <aside class="topic-side">
+        <div class="side-card"><h3>Common mistakes</h3><div class="mistake-mini"><b>Վեկտորի երկարությունը հաշվել x+y</b><p>Ճիշտը |a|=√(x²+y²)։</p></div><div class="mistake-mini"><b>Dot product-ում մոռանալ զույգերով բազմապատկել</b><p>a⃗·b⃗=x₁x₂+y₁y₂։</p></div><div class="mistake-mini"><b>Անկյան cos բանաձևում մոռանալ բաժանել երկարությունների արտադրյալին</b><p>cosφ=(a·b)/(|a||b|)։</p></div></div>
+        <div class="side-card"><h3>Բոլոր բանաձևերը</h3><p>Այս թեմայում կա <b>7</b> formula card։</p><a class="soft-btn" href="formulas.html">Տեսնել formula library-ում</a></div>
+      </aside>
+    </section>
+    <section class="panel">
+      <div class="section-head"><div><span class="eyebrow">Full formula list</span><h2>Վեկտորներ — ամբողջ ցուցակը</h2></div><p>Ամեն քարտ ունի նաև կապ/բացատրություն, որպեսզի անգիր սովորելը չլինի կույր։</p></div>
+      <div class="mini-formula-grid dense"><article class="mini-formula-card"><h3>Վեկտորի կոորդինատներ</h3><div class="formula-line">AB⃗ = (x₂−x₁ ; y₂−y₁)</div><p>Երկու կետով տրված վեկտորի կոորդինատները գտնելու համար։</p><details open><summary>Կապ / որտեղից է գալիս</summary><p>Վեկտորը ցույց է տալիս A-ից B տեղափոխությունը, այսինքն՝ վերջնակետի կոորդինատներից հանում ենք սկզբնակետինը։</p></details></article><article class="mini-formula-card"><h3>Վեկտորի երկարություն</h3><div class="formula-line">|a⃗| = √(x² + y²)</div><p>Վեկտորի մոդուլը գտնելու համար։</p><details open><summary>Կապ / որտեղից է գալիս</summary><p>Վեկտորի x և y բաղադրիչները ուղղանկյուն եռանկյան էջեր են, ուստի Պյութագորասից։</p></details></article><article class="mini-formula-card"><h3>Վեկտորների գումարում</h3><div class="formula-line">a⃗ + b⃗ = (x₁+x₂ ; y₁+y₂)</div><p>Երկու վեկտորի գումարը կոորդինատներով գտնելու համար։</p><details open><summary>Կապ / որտեղից է գալիս</summary><p>Վեկտորները գումարվում են ըստ նույն ուղղությունների տեղափոխությունների գումարման։</p></details></article><article class="mini-formula-card"><h3>Վեկտորների տարբերություն</h3><div class="formula-line">a⃗ − b⃗ = (x₁−x₂ ; y₁−y₂)</div><p>Վեկտորների տարբերությունը կոորդինատներով գտնելու համար։</p><details open><summary>Կապ / որտեղից է գալիս</summary><p>Տարբերությունը գումարում է հակադիր վեկտորը՝ a⃗ + (−b⃗)։</p></details></article><article class="mini-formula-card"><h3>Սկալյար արտադրյալ կոորդինատներով</h3><div class="formula-line">a⃗·b⃗ = x₁x₂ + y₁y₂</div><p>Վեկտորների անկյունը, ուղղահայացությունը և արտադրյալը գտնելու համար։</p><details open><summary>Կապ / որտեղից է գալիս</summary><p>Սկալյար արտադրյալը չափում է մեկ վեկտորի պրոյեկցիան մյուսի ուղղությամբ։</p></details></article><article class="mini-formula-card"><h3>Սկալյար արտադրյալ անկյունով</h3><div class="formula-line">a⃗·b⃗ = |a⃗||b⃗|cosφ</div><p>Երկու վեկտորների միջև անկյուն գտնելու համար։</p><details open><summary>Կապ / որտեղից է գալիս</summary><p>Կապում է սկալյար արտադրյալը վեկտորների երկարությունների և նրանց միջև անկյան հետ։</p></details></article><article class="mini-formula-card"><h3>Ուղղահայաց վեկտորներ</h3><div class="formula-line">a⃗·b⃗ = 0</div><p>Վեկտորների ուղղահայացությունը ստուգելու համար։</p><details open><summary>Կապ / որտեղից է գալիս</summary><p>Եթե φ=90°, ապա cos90°=0, հետևաբար a⃗·b⃗=|a⃗||b⃗|·0=0։</p></details></article></div>
+    </section>
+    
+  </main>
+  <div class="toast" id="toast">Պատրաստ է</div>
+  <script src="data/geometry-data.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

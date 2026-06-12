@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="hy">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>GeometryLab — Խաղեր</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="site-header-row">
+      <a class="brand-link" href="index.html"><span class="brand-symbol">△</span><span>GeometryLab</span></a>
+      <nav class="site-nav" aria-label="Main navigation"><a href="index.html" class="">Գլխավոր</a><a href="formulas.html" class="">Բանաձևեր</a><a href="visuals.html" class="">Պատկերներ</a><a href="games.html" class="active">Խաղեր</a><a href="practice.html" class="">Մարզում</a><a href="mistakes.html" class="">Սխալներ</a><a href="connections.html" class="">Կապեր</a><a href="progress.html" class="">Progress</a><a href="cheatsheets.html" class="">Cheat sheets</a><a href="guide.html" class="">Ուղեցույց</a></nav>
+      <div class="site-actions">
+        <button id="themeBtn" type="button">🌙 Dark</button>
+        <button id="resetStatsBtn" type="button">Reset stats</button>
+      </div>
+    </div>
+  </header>
+  <main class="app-shell">
+    <section class="page-intro">
+      <h1>Խաղեր</h1>
+      <p>Բանաձևերը և պատկերների մասերը հիշելու համար․ խաղերը պահում են վիճակագրություն և ցույց տալիս թույլ բանաձևերը։</p>
+    </section>
+<section class="panel" id="games">
+<div class="section-heading">
+<div>
+<p class="eyebrow">Step 6 games</p>
+<h2>Խաղեր</h2>
+</div>
+<p>Այստեղ արդեն կա երկու խաղ․ բանաձևերի հիշելու խաղ և պատկեր ճանաչելու խաղ։ Մեկը մարզում է բանաձևերը, մյուսը՝ երկրաչափական մասերը աչքով ճանաչելը։</p>
+</div>
+<div class="game-mode-grid" id="gameModeGrid"></div>
+<article aria-label="Geometry formula memory game" class="formula-game-card" id="formulaMemoryGame">
+<div class="game-topline">
+<div>
+<p class="eyebrow">Բանաձևերի հիշելու խաղ</p>
+<h3>Գուշակիր բացակայող մասը</h3>
+<p>Քարտը կարող է ցույց տալ կամ բանաձևի ձախ մասը, կամ աջ մասը։ Դու գրում ես բացակայող կողմը։</p>
+</div>
+<div class="game-actions">
+<label class="game-select-label">Թեմա
+              <select id="formulaGameTopic"></select>
+</label>
+<button class="primary-button" id="newFormulaGameBtn" type="button">Նոր խաղ</button>
+</div>
+</div>
+<div aria-live="polite" class="game-stats-row" id="formulaGameStats"></div>
+<div class="formula-game-layout">
+<div class="formula-question-panel">
+<div class="question-meta-row">
+<span class="question-topic-badge" id="formulaGameTopicBadge">—</span>
+<span class="question-progress" id="formulaGameProgress">—</span>
+</div>
+<h4 id="formulaGameTitle">Բանաձև</h4>
+<div class="formula-side-card">
+<span id="formulaGamePromptLabel">Տրված է</span>
+<strong id="formulaGamePrompt">—</strong>
+</div>
+<div class="formula-missing-note" id="formulaGameMissingNote">Գրիր բացակայող մասը։</div>
+<label class="answer-box-label" for="formulaGameAnswer">Քո պատասխանը</label>
+<input autocomplete="off" class="answer-box" id="formulaGameAnswer" placeholder="օր․ a·h / 2 կամ S" type="text"/>
+<div class="game-button-row">
+<button class="primary-button" id="checkFormulaGameBtn" type="button">Ստուգել</button>
+<button id="showFormulaGameAnswerBtn" type="button">Ցույց տալ</button>
+<button id="nextFormulaCardBtn" type="button">Հաջորդ</button>
+</div>
+<div aria-live="polite" class="formula-feedback" id="formulaGameFeedback"></div>
+</div>
+<aside class="formula-help-panel">
+<h4>Ինչ է հիշել</h4>
+<div class="connection-box" id="formulaGameConnection">—</div>
+<div class="example-box" id="formulaGameExample">—</div>
+<div class="checker-note">
+              Պատասխանների ստուգումը անտեսում է բացատները և ընդունում է նման նշաններ՝ <b>·</b>, <b>*</b>, <b>×</b>։ Եթե չես կարողանում գրել հատուկ նշանը, սեղմիր «Ցույց տալ»։
+            </div>
+</aside>
+</div>
+<details class="weak-details" id="weakFormulaDetails">
+<summary>Թույլ բանաձևեր / հաճախ սխալվածները</summary>
+<div class="weak-formula-list" id="weakFormulaList"></div>
+</details>
+</article>
+<article aria-label="Geometry figure recognition game" class="figure-game-card" id="figureRecognitionGame">
+<div class="game-topline">
+<div>
+<p class="eyebrow">Պատկեր ճանաչելու խաղ</p>
+<h3>Ճանաչիր նշված մասը</h3>
+<p>Խաղը ցույց է տալիս դինամիկ երկրաչափական պատկեր։ Դու պետք է ընտրես՝ ինչ է գունավոր նշված հատվածը կամ մասը։</p>
+</div>
+<div class="game-actions">
+<label class="game-select-label">Թեմա
+              <select id="figureGameTopic"></select>
+</label>
+<button class="primary-button" id="newFigureGameBtn" type="button">Նոր խաղ</button>
+</div>
+</div>
+<div aria-live="polite" class="game-stats-row" id="figureGameStats"></div>
+<div class="figure-game-layout">
+<div class="figure-visual-panel">
+<div class="question-meta-row">
+<span class="question-topic-badge" id="figureGameTopicBadge">—</span>
+<span class="question-progress" id="figureGameProgress">—</span>
+</div>
+<h4 id="figureGameTitle">Պատկեր</h4>
+<div aria-label="Figure question visual" class="figure-game-svg-wrap" id="figureGameSvgWrap"></div>
+</div>
+<div class="figure-question-panel">
+<p class="figure-question-text" id="figureGameQuestion">—</p>
+<div class="figure-choice-grid" id="figureChoiceGrid"></div>
+<div class="game-button-row">
+<button id="showFigureAnswerBtn" type="button">Ցույց տալ</button>
+<button class="primary-button" id="nextFigureCardBtn" type="button">Հաջորդ</button>
+</div>
+<div aria-live="polite" class="formula-feedback" id="figureGameFeedback"></div>
+<div class="checker-note">
+              Նպատակը միայն բանաձև հիշելը չէ․ պետք է աչքով ճանաչել բարձրությունը, միջնագիծը, շառավիղը, լարը, սեկտորը, վեկտորների անկյունը և այլն։
+            </div>
+</div>
+</div>
+</article>
+</section>
+  </main>
+  <div class="toast" id="toast">Պատրաստ է</div>
+  <script src="data/geometry-data.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

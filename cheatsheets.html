@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="hy">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>GeometryLab — Cheat sheets</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="site-header-row">
+      <a class="brand-link" href="index.html"><span class="brand-symbol">△</span><span>GeometryLab</span></a>
+      <nav class="site-nav" aria-label="Main navigation"><a href="index.html" class="">Գլխավոր</a><a href="formulas.html" class="">Բանաձևեր</a><a href="visuals.html" class="">Պատկերներ</a><a href="games.html" class="">Խաղեր</a><a href="practice.html" class="">Մարզում</a><a href="mistakes.html" class="">Սխալներ</a><a href="connections.html" class="">Կապեր</a><a href="progress.html" class="">Progress</a><a href="cheatsheets.html" class="active">Cheat sheets</a><a href="guide.html" class="">Ուղեցույց</a></nav>
+      <div class="site-actions"><button id="themeBtn" type="button">🌙 Dark</button><button id="resetStatsBtn" type="button">Reset stats</button></div>
+    </div>
+  </header>
+  <main class="app-shell">
+
+<section class="page-intro"><p class="eyebrow">Printable</p><h1>Cheat sheets</h1><p>Տպվող բանաձևերի թերթիկներ՝ ըստ թեմաների։ Կարող ես տպել ամբողջը կամ միայն մի թեմա։</p><div class="topic-action-row"><button type="button" onclick="window.print()" class="soft-btn primary-link">Print current page</button><a class="soft-btn" href="formulas.html">Formula library</a></div></section>
+<section class="panel"><div class="section-head"><div><span class="eyebrow">Sheets</span><h2>Ընտրիր բաժինը</h2></div><p>Տպելու ժամանակ navigation-ը և կոճակները կթաքնվեն։</p></div><div id="cheatsheetTabs" class="formula-filter-row"></div><div id="cheatsheetContent" class="cheatsheet-content"></div></section>
+
+  </main>
+  <div class="toast" id="toast">Պատրաստ է</div>
+  <script src="data/geometry-data.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

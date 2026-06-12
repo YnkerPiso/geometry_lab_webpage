@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="hy">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>GeometryLab — Շրջան և շրջանագիծ</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="site-header-row">
+      <a class="brand-link" href="index.html"><span class="brand-symbol">△</span><span>GeometryLab</span></a>
+      <nav class="site-nav" aria-label="Main navigation"><a href="index.html" class="">Գլխավոր</a><a href="formulas.html" class="">Բանաձևեր</a><a href="visuals.html" class="">Պատկերներ</a><a href="games.html" class="">Խաղեր</a><a href="practice.html" class="">Մարզում</a><a href="mistakes.html" class="">Սխալներ</a><a href="connections.html" class="">Կապեր</a><a href="progress.html" class="">Progress</a><a href="cheatsheets.html" class="">Cheat sheets</a><a href="guide.html" class="active">Ուղեցույց</a></nav>
+      <div class="site-actions"><button id="themeBtn" type="button">🌙 Dark</button><button id="resetStatsBtn" type="button">Reset stats</button></div>
+    </div>
+  </header>
+  <main class="app-shell">
+
+    <section class="page-intro topic-hero">
+      <p class="eyebrow">Topic page</p>
+      <h1>Շրջան և շրջանագիծ</h1>
+      <p>Շառավիղ, տրամագիծ, լար, աղեղ, սեկտոր, ներգծյալ և կենտրոնական անկյուններ։</p>
+      <div class="topic-action-row"><a class="soft-btn primary-link" href="visuals.html#circleVisual">Բացել interactive visual</a><a class="soft-btn" href="practice.html?topic=circle">Բացել այս թեմայի practice</a><a class="soft-btn" href="games.html">Խաղեր</a></div>
+    </section>
+    <section class="panel topic-layout">
+      <div class="topic-main">
+        <div class="section-head"><div><span class="eyebrow">Theory</span><h2>Ինչ պետք է հասկանալ</h2></div></div>
+        <div class="theory-stack"><div class="theory-box"><span>1</span><p>Շառավիղը կենտրոնից մինչև շրջանագիծ է, իսկ տրամագիծը երկու շառավիղ է։</p></div><div class="theory-box"><span>2</span><p>Ներգծյալ անկյունը հենված նույն աղեղի վրա կենտրոնական անկյան կեսն է։</p></div><div class="theory-box"><span>3</span><p>Շոշափողը շառավղին ուղղահայաց է շփման կետում։</p></div></div>
+        <div class="section-head compact"><div><span class="eyebrow">Must know</span><h2>Ամենակարևոր բանաձևերը</h2></div></div>
+        <div class="mini-formula-grid"><article class="mini-formula-card"><h3>Տրամագիծ և շառավիղ</h3><div class="formula-line">d = 2r</div><p>Շառավղից տրամագիծ կամ հակառակը գտնելու համար։</p><details open><summary>Կապ / որտեղից է գալիս</summary><p>Տրամագիծը կենտրոնով անցնող լարն է և կազմված է երկու շառավղից։</p></details></article><article class="mini-formula-card"><h3>Շրջանի մակերես</h3><div class="formula-line">S = πr²</div><p>Շրջանի ներսի մակերեսը գտնելու համար։</p><details open><summary>Կապ / որտեղից է գալիս</summary><p>Շրջանը կարելի է պատկերացնել շատ փոքր սեկտորներից կազմված, որոնք մոտավորապես տալիս են ուղղանկյուն՝ հիմքով πr և բարձրությամբ r։</p></details></article></div>
+        <div class="section-head compact"><div><span class="eyebrow">Example</span><h2>Լուծված օրինակ</h2></div></div>
+        <article class="solved-example"><b>r=6, α=60°։ Գտնել սեկտորի մակերեսը։</b><p>S=π·36·60/360=6π։</p></article>
+      </div>
+      <aside class="topic-side">
+        <div class="side-card"><h3>Common mistakes</h3><div class="mistake-mini"><b>Տրամագիծը օգտագործել շառավղի տեղ</b><p>Եթե տրված է d, ապա r=d/2։</p></div><div class="mistake-mini"><b>Սեկտորի անկյունը չբաժանել 360°-ի</b><p>Ssector = πr²·α/360°։</p></div><div class="mistake-mini"><b>Աղեղի երկարությունը շփոթել սեկտորի մակերեսի հետ</b><p>Աղեղը երկարություն է, սեկտորը մակերես։</p></div></div>
+        <div class="side-card"><h3>Բոլոր բանաձևերը</h3><p>Այս թեմայում կա <b>8</b> formula card։</p><a class="soft-btn" href="formulas.html">Տեսնել formula library-ում</a></div>
+      </aside>
+    </section>
+    <section class="panel">
+      <div class="section-head"><div><span class="eyebrow">Full formula list</span><h2>Շրջան և շրջանագիծ — ամբողջ ցուցակը</h2></div><p>Ամեն քարտ ունի նաև կապ/բացատրություն, որպեսզի անգիր սովորելը չլինի կույր։</p></div>
+      <div class="mini-formula-grid dense"><article class="mini-formula-card"><h3>Տրամագիծ և շառավիղ</h3><div class="formula-line">d = 2r</div><p>Շառավղից տրամագիծ կամ հակառակը գտնելու համար։</p><details open><summary>Կապ / որտեղից է գալիս</summary><p>Տրամագիծը կենտրոնով անցնող լարն է և կազմված է երկու շառավղից։</p></details></article><article class="mini-formula-card"><h3>Շրջանագծի երկարություն</h3><div class="formula-line">C = 2πr = πd</div><p>Շրջանագծի ամբողջ երկարությունը գտնելու համար։</p><details open><summary>Կապ / որտեղից է գալիս</summary><p>π-ն շրջանագծի երկարության և տրամագծի հարաբերությունն է՝ C/d=π։</p></details></article><article class="mini-formula-card"><h3>Շրջանի մակերես</h3><div class="formula-line">S = πr²</div><p>Շրջանի ներսի մակերեսը գտնելու համար։</p><details open><summary>Կապ / որտեղից է գալիս</summary><p>Շրջանը կարելի է պատկերացնել շատ փոքր սեկտորներից կազմված, որոնք մոտավորապես տալիս են ուղղանկյուն՝ հիմքով πr և բարձրությամբ r։</p></details></article><article class="mini-formula-card"><h3>Աղեղի երկարություն աստիճաններով</h3><div class="formula-line">l = 2πr · α/360°</div><p>Երբ տրված է կենտրոնական անկյունը աստիճաններով։</p><details open><summary>Կապ / որտեղից է գալիս</summary><p>Աղեղը ամբողջ շրջանագծի α/360 մասն է։</p></details></article><article class="mini-formula-card"><h3>Սեկտորի մակերես աստիճաններով</h3><div class="formula-line">Sₛ = πr² · α/360°</div><p>Սեկտորի մակերես գտնելու համար։</p><details open><summary>Կապ / որտեղից է գալիս</summary><p>Սեկտորը ամբողջ շրջանի α/360 մասն է։</p></details></article><article class="mini-formula-card"><h3>Ներգծյալ անկյուն</h3><div class="formula-line">∠ABC = 1/2 · arcAC</div><p>Շրջանագծում անկյուններ գտնելու համար։</p><details open><summary>Կապ / որտեղից է գալիս</summary><p>Ներգծյալ անկյունը հավասար է նույն աղեղին հենված կենտրոնական անկյան կեսին։</p></details></article><article class="mini-formula-card"><h3>Կենտրոնական անկյուն և աղեղ</h3><div class="formula-line">∠AOB = arcAB</div><p>Կենտրոնական անկյունը հավասար է իր հենված աղեղի աստիճանային չափին։</p><details open><summary>Կապ / որտեղից է գալիս</summary><p>Աղեղի աստիճանային չափը սահմանվում է համապատասխան կենտրոնական անկյան չափով։</p></details></article><article class="mini-formula-card"><h3>Շոշափող և շառավիղ</h3><div class="formula-line">∠(r, tangent) = 90°</div><p>Շոշափողի խնդիրներում ուղղանկյուն եռանկյուն ստանալու համար։</p><details open><summary>Կապ / որտեղից է գալիս</summary><p>Շոշափողը շրջանագծին ունի մեկ ընդհանուր կետ, իսկ այդ կետին տարված շառավիղը ուղղահայաց է շոշափողին։</p></details></article></div>
+    </section>
+    
+  </main>
+  <div class="toast" id="toast">Պատրաստ է</div>
+  <script src="data/geometry-data.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

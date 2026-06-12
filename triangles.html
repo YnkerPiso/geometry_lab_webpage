@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="hy">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>GeometryLab — Եռանկյուններ</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="site-header-row">
+      <a class="brand-link" href="index.html"><span class="brand-symbol">△</span><span>GeometryLab</span></a>
+      <nav class="site-nav" aria-label="Main navigation"><a href="index.html" class="">Գլխավոր</a><a href="formulas.html" class="">Բանաձևեր</a><a href="visuals.html" class="">Պատկերներ</a><a href="games.html" class="">Խաղեր</a><a href="practice.html" class="">Մարզում</a><a href="mistakes.html" class="">Սխալներ</a><a href="connections.html" class="">Կապեր</a><a href="progress.html" class="">Progress</a><a href="cheatsheets.html" class="">Cheat sheets</a><a href="guide.html" class="active">Ուղեցույց</a></nav>
+      <div class="site-actions"><button id="themeBtn" type="button">🌙 Dark</button><button id="resetStatsBtn" type="button">Reset stats</button></div>
+    </div>
+  </header>
+  <main class="app-shell">
+
+    <section class="page-intro topic-hero">
+      <p class="eyebrow">Topic page</p>
+      <h1>Եռանկյուններ</h1>
+      <p>Կողմեր, անկյուններ, բարձրություն, միջնագիծ, կիսորդ, մակերես, նմանություն, ուղղանկյուն եռանկյուն։</p>
+      <div class="topic-action-row"><a class="soft-btn primary-link" href="visuals.html#triangleVisual">Բացել interactive visual</a><a class="soft-btn" href="practice.html?topic=triangles">Բացել այս թեմայի practice</a><a class="soft-btn" href="games.html">Խաղեր</a></div>
+    </section>
+    <section class="panel topic-layout">
+      <div class="topic-main">
+        <div class="section-head"><div><span class="eyebrow">Theory</span><h2>Ինչ պետք է հասկանալ</h2></div></div>
+        <div class="theory-stack"><div class="theory-box"><span>1</span><p>Եռանկյան երեք անկյունների գումարը միշտ 180° է։</p></div><div class="theory-box"><span>2</span><p>Բարձրությունը միշտ ուղղահայաց է հիմքին, իսկ միջնագիծը կողմը կիսում է երկու հավասար մասի։</p></div><div class="theory-box"><span>3</span><p>Ուղղանկյուն եռանկյան մեջ Պյութագորասի թեորեմը ամենաարագ գործիքն է երկարություններ գտնելու համար։</p></div></div>
+        <div class="section-head compact"><div><span class="eyebrow">Must know</span><h2>Ամենակարևոր բանաձևերը</h2></div></div>
+        <div class="mini-formula-grid"><article class="mini-formula-card"><h3>Եռանկյան մակերես՝ հիմքով և բարձրությամբ</h3><div class="formula-line">S = a·hₐ / 2</div><p>Ամենահաճախ օգտագործվող եռանկյան մակերեսի բանաձևը։</p><details open><summary>Կապ / որտեղից է գալիս</summary><p>Եռանկյունը նույն հիմքով և բարձրությամբ զուգահեռագծի կեսն է․ զուգահեռագծի մակերեսը a·h է, ուրեմն եռանկյանը՝ a·h/2։</p></details></article><article class="mini-formula-card"><h3>Պյութագորասի թեորեմ</h3><div class="formula-line">c² = a² + b²</div><p>Միայն ուղղանկյուն եռանկյան համար։</p><details open><summary>Կապ / որտեղից է գալիս</summary><p>Ուղղանկյուն եռանկյան կողմերի վրա կառուցված քառակուսիների մակերեսների կապից։</p></details></article><article class="mini-formula-card"><h3>Նման եռանկյունների կողմերի հարաբերություն</h3><div class="formula-line">a₁/a₂ = b₁/b₂ = c₁/c₂ = k</div><p>Երբ եռանկյունները նման են և պետք է գտնել անհայտ կողմ։</p><details open><summary>Կապ / որտեղից է գալիս</summary><p>Նման եռանկյուններում համապատասխան անկյունները հավասար են, իսկ համապատասխան կողմերը համեմատական են։</p></details></article><article class="mini-formula-card"><h3>Հավասարակողմ եռանկյան մակերես</h3><div class="formula-line">S = a²√3 / 4</div><p>Հավասարակողմ եռանկյան մակերես առանց բարձրությունը առանձին հաշվելու։</p><details open><summary>Կապ / որտեղից է գալիս</summary><p>S=a·h/2 և h=a√3/2, ուրեմն S=a·a√3/2/2=a²√3/4։</p></details></article><article class="mini-formula-card"><h3>Եռանկյան անկյունների գումար</h3><div class="formula-line">A + B + C = 180°</div><p>Երբ տրված են երկու անկյուններ կամ պետք է գտնել երրորդը։</p><details open><summary>Կապ / որտեղից է գալիս</summary><p>Եռանկյան կողմին զուգահեռ ուղիղ տանելով՝ երեք անկյունները կազմում են փռված անկյուն՝ 180°։</p></details></article></div>
+        <div class="section-head compact"><div><span class="eyebrow">Example</span><h2>Լուծված օրինակ</h2></div></div>
+        <article class="solved-example"><b>Տրված է a=10, h=6։ Գտնել S։</b><p>S = a·h/2 = 10·6/2 = 30։</p></article>
+      </div>
+      <aside class="topic-side">
+        <div class="side-card"><h3>Common mistakes</h3><div class="mistake-mini"><b>Մակերեսում մոռանալ /2-ը</b><p>S = a·h/2, ոչ թե a·h։</p></div><div class="mistake-mini"><b>Նման եռանկյուններում շփոթել կողմերի հերթը</b><p>Գրիր համապատասխան կողմերը նույն հերթականությամբ։</p></div><div class="mistake-mini"><b>Ներքնաձիգը խառնել էջի հետ</b><p>Ներքնաձիգը միշտ ուղղանկյան դիմացի ամենաերկար կողմն է։</p></div></div>
+        <div class="side-card"><h3>Բոլոր բանաձևերը</h3><p>Այս թեմայում կա <b>12</b> formula card։</p><a class="soft-btn" href="formulas.html">Տեսնել formula library-ում</a></div>
+      </aside>
+    </section>
+    <section class="panel">
+      <div class="section-head"><div><span class="eyebrow">Full formula list</span><h2>Եռանկյուններ — ամբողջ ցուցակը</h2></div><p>Ամեն քարտ ունի նաև կապ/բացատրություն, որպեսզի անգիր սովորելը չլինի կույր։</p></div>
+      <div class="mini-formula-grid dense"><article class="mini-formula-card"><h3>Եռանկյան անկյունների գումար</h3><div class="formula-line">A + B + C = 180°</div><p>Երբ տրված են երկու անկյուններ կամ պետք է գտնել երրորդը։</p><details open><summary>Կապ / որտեղից է գալիս</summary><p>Եռանկյան կողմին զուգահեռ ուղիղ տանելով՝ երեք անկյունները կազմում են փռված անկյուն՝ 180°։</p></details></article><article class="mini-formula-card"><h3>Եռանկյան մակերես՝ հիմքով և բարձրությամբ</h3><div class="formula-line">S = a·hₐ / 2</div><p>Ամենահաճախ օգտագործվող եռանկյան մակերեսի բանաձևը։</p><details open><summary>Կապ / որտեղից է գալիս</summary><p>Եռանկյունը նույն հիմքով և բարձրությամբ զուգահեռագծի կեսն է․ զուգահեռագծի մակերեսը a·h է, ուրեմն եռանկյանը՝ a·h/2։</p></details></article><article class="mini-formula-card"><h3>Մակերես՝ երկու կողմով և նրանց անկյունով</h3><div class="formula-line">S = ab·sinC / 2</div><p>Երբ տրված են երկու կողմ և դրանց միջև ընկած անկյունը։</p><details open><summary>Կապ / որտեղից է գալիս</summary><p>Եթե b կողմից իջեցված բարձրությունը h = b·sinC է, ապա S = a·h/2 = a·b·sinC/2։</p></details></article><article class="mini-formula-card"><h3>Հերոնի բանաձև</h3><div class="formula-line">S = √(p(p−a)(p−b)(p−c))</div><p>Երբ հայտնի են եռանկյան երեք կողմերը։</p><details open><summary>Կապ / որտեղից է գալիս</summary><p>Ստացվում է եռանկյան մակերեսի բանաձևերից և կոսինուսների թեորեմից․ օգտագործվում է առանց բարձրություն գտնելու։</p></details></article><article class="mini-formula-card"><h3>Եռանկյան պարագիծ</h3><div class="formula-line">P = a + b + c</div><p>Երբ պետք է գտնել կողմերի գումարը։</p><details open><summary>Կապ / որտեղից է գալիս</summary><p>Պարագիծը փակ գծի ամբողջ երկարությունն է, այսինքն՝ բոլոր կողմերի գումարը։</p></details></article><article class="mini-formula-card"><h3>Պյութագորասի թեորեմ</h3><div class="formula-line">c² = a² + b²</div><p>Միայն ուղղանկյուն եռանկյան համար։</p><details open><summary>Կապ / որտեղից է գալիս</summary><p>Ուղղանկյուն եռանկյան կողմերի վրա կառուցված քառակուսիների մակերեսների կապից։</p></details></article><article class="mini-formula-card"><h3>Ուղղանկյուն եռանկյան մակերես</h3><div class="formula-line">S = ab / 2</div><p>Երբ երկու էջերը հայտնի են։</p><details open><summary>Կապ / որտեղից է գալիս</summary><p>Սա S = a·h/2 բանաձևի հատուկ դեպքն է, որովհետև մեկ էջը մյուսի բարձրությունն է։</p></details></article><article class="mini-formula-card"><h3>Հավասարակողմ եռանկյան բարձրություն</h3><div class="formula-line">h = a√3 / 2</div><p>Հավասարակողմ եռանկյան բարձրություն արագ գտնելու համար։</p><details open><summary>Կապ / որտեղից է գալիս</summary><p>Բարձրությունը կիսում է հիմքը և ստեղծում 30°-60°-90° ուղղանկյուն եռանկյուն, որտեղ h² = a² − (a/2)²։</p></details></article><article class="mini-formula-card"><h3>Հավասարակողմ եռանկյան մակերես</h3><div class="formula-line">S = a²√3 / 4</div><p>Հավասարակողմ եռանկյան մակերես առանց բարձրությունը առանձին հաշվելու։</p><details open><summary>Կապ / որտեղից է գալիս</summary><p>S=a·h/2 և h=a√3/2, ուրեմն S=a·a√3/2/2=a²√3/4։</p></details></article><article class="mini-formula-card"><h3>Միջնագծի բանաձև</h3><div class="formula-line">mₐ = 1/2√(2b² + 2c² − a²)</div><p>Երբ խնդրում են կողմերից գտնել միջնագիծը։</p><details open><summary>Կապ / որտեղից է գալիս</summary><p>Ապոլոնիոսի թեորեմից․ b²+c²=2(mₐ²+(a/2)²)։</p></details></article><article class="mini-formula-card"><h3>Նման եռանկյունների կողմերի հարաբերություն</h3><div class="formula-line">a₁/a₂ = b₁/b₂ = c₁/c₂ = k</div><p>Երբ եռանկյունները նման են և պետք է գտնել անհայտ կողմ։</p><details open><summary>Կապ / որտեղից է գալիս</summary><p>Նման եռանկյուններում համապատասխան անկյունները հավասար են, իսկ համապատասխան կողմերը համեմատական են։</p></details></article><article class="mini-formula-card"><h3>Նման պատկերների մակերեսների հարաբերություն</h3><div class="formula-line">S₁/S₂ = k²</div><p>Նման եռանկյունների/պատկերների մակերեսների խնդիրներում։</p><details open><summary>Կապ / որտեղից է գալիս</summary><p>Մակերեսը կախված է երկու չափերից, դրա համար եթե երկարությունները մեծանում են k անգամ, մակերեսը մեծանում է k² անգամ։</p></details></article></div>
+    </section>
+    
+  </main>
+  <div class="toast" id="toast">Պատրաստ է</div>
+  <script src="data/geometry-data.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

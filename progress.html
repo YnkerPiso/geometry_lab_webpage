@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="hy">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>GeometryLab — Progress</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="site-header-row">
+      <a class="brand-link" href="index.html"><span class="brand-symbol">△</span><span>GeometryLab</span></a>
+      <nav class="site-nav" aria-label="Main navigation"><a href="index.html" class="">Գլխավոր</a><a href="formulas.html" class="">Բանաձևեր</a><a href="visuals.html" class="">Պատկերներ</a><a href="games.html" class="">Խաղեր</a><a href="practice.html" class="">Մարզում</a><a href="mistakes.html" class="">Սխալներ</a><a href="connections.html" class="">Կապեր</a><a href="progress.html" class="active">Progress</a><a href="cheatsheets.html" class="">Cheat sheets</a><a href="guide.html" class="">Ուղեցույց</a></nav>
+      <div class="site-actions"><button id="themeBtn" type="button">🌙 Dark</button><button id="resetStatsBtn" type="button">Reset stats</button></div>
+    </div>
+  </header>
+  <main class="app-shell">
+
+<section class="page-intro"><p class="eyebrow">Saved locally</p><h1>Progress dashboard</h1><p>Այս էջը կարդում է նույն browser-ի localStorage վիճակագրությունը՝ formula game, figure game և practice-ից։</p></section>
+<section class="panel"><div class="section-head"><div><span class="eyebrow">Stats</span><h2>Քո արդյունքները</h2></div><p>Եթե բացես ուրիշ browser/device, տվյալները առանձին կլինեն։</p></div><div id="progressDashboard" class="progress-grid"></div></section>
+<section class="panel"><div class="section-head"><div><span class="eyebrow">Weak items</span><h2>Թույլ բանաձևեր / խորհուրդներ</h2></div></div><div id="progressWeakList" class="weak-progress-list"></div></section>
+
+  </main>
+  <div class="toast" id="toast">Պատրաստ է</div>
+  <script src="data/geometry-data.js"></script>
+  <script src="data/geometry-practice.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

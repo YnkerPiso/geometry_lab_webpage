@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="hy">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>GeometryLab — Կոորդինատային երկրաչափություն</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="site-header-row">
+      <a class="brand-link" href="index.html"><span class="brand-symbol">△</span><span>GeometryLab</span></a>
+      <nav class="site-nav" aria-label="Main navigation"><a href="index.html" class="">Գլխավոր</a><a href="formulas.html" class="">Բանաձևեր</a><a href="visuals.html" class="">Պատկերներ</a><a href="games.html" class="">Խաղեր</a><a href="practice.html" class="">Մարզում</a><a href="mistakes.html" class="">Սխալներ</a><a href="connections.html" class="">Կապեր</a><a href="progress.html" class="">Progress</a><a href="cheatsheets.html" class="">Cheat sheets</a><a href="guide.html" class="active">Ուղեցույց</a></nav>
+      <div class="site-actions"><button id="themeBtn" type="button">🌙 Dark</button><button id="resetStatsBtn" type="button">Reset stats</button></div>
+    </div>
+  </header>
+  <main class="app-shell">
+
+    <section class="page-intro topic-hero">
+      <p class="eyebrow">Topic page</p>
+      <h1>Կոորդինատային երկրաչափություն</h1>
+      <p>Կետեր, հեռավորություն, միջնակետ, ուղղի հավասարում և շրջանագծի հավասարում։</p>
+      <div class="topic-action-row"><a class="soft-btn primary-link" href="visuals.html#coordinateVisual">Բացել interactive visual</a><a class="soft-btn" href="practice.html?topic=coordinate">Բացել այս թեմայի practice</a><a class="soft-btn" href="games.html">Խաղեր</a></div>
+    </section>
+    <section class="panel topic-layout">
+      <div class="topic-main">
+        <div class="section-head"><div><span class="eyebrow">Theory</span><h2>Ինչ պետք է հասկանալ</h2></div></div>
+        <div class="theory-stack"><div class="theory-box"><span>1</span><p>Կոորդինատային խնդիրների մեծ մասը գալիս է Պյութագորասից։</p></div><div class="theory-box"><span>2</span><p>Միջնակետը գտնելու համար x-երը և y-երը միջինացվում են առանձին։</p></div><div class="theory-box"><span>3</span><p>Ուղղի թեքությունը ցույց է տալիս y-ի փոփոխությունը x-ի փոփոխության նկատմամբ։</p></div></div>
+        <div class="section-head compact"><div><span class="eyebrow">Must know</span><h2>Ամենակարևոր բանաձևերը</h2></div></div>
+        <div class="mini-formula-grid"><article class="mini-formula-card"><h3>Հատվածի միջնակետ</h3><div class="formula-line">M = ((x₁+x₂)/2 ; (y₁+y₂)/2)</div><p>Երկու կետերի միջնակետ գտնելու համար։</p><details open><summary>Կապ / որտեղից է գալիս</summary><p>Միջնակետի կոորդինատները ծայրակետերի համապատասխան կոորդինատների միջին թվաբանականն են։</p></details></article><article class="mini-formula-card"><h3>Ուղղի թեքության գործակից</h3><div class="formula-line">k = (y₂−y₁)/(x₂−x₁)</div><p>Ուղղի հավասարում կազմելու և զուգահեռ/ուղղահայաց կապերը ստուգելու համար։</p><details open><summary>Կապ / որտեղից է գալիս</summary><p>k-ն ցույց է տալիս y-ի փոփոխությունը բաժանած x-ի փոփոխությանը։</p></details></article></div>
+        <div class="section-head compact"><div><span class="eyebrow">Example</span><h2>Լուծված օրինակ</h2></div></div>
+        <article class="solved-example"><b>A(1,2), B(5,5)։ Գտնել AB։</b><p>AB=√((5−1)²+(5−2)²)=√(16+9)=5։</p></article>
+      </div>
+      <aside class="topic-side">
+        <div class="side-card"><h3>Common mistakes</h3><div class="mistake-mini"><b>x₂−x₁-ի նշանը սխալ դնել</b><p>Հեռավորության մեջ քառակուսի է, բայց slope-ի մեջ նշանը կարևոր է։</p></div><div class="mistake-mini"><b>Միջնակետում մոռանալ բաժանել 2-ի</b><p>M=((x₁+x₂)/2;(y₁+y₂)/2)։</p></div><div class="mistake-mini"><b>Շրջանագծի հավասարման մեջ կենտրոնի նշանը փոխվում է</b><p>(x−a)²+(y−b)²=r²։</p></div></div>
+        <div class="side-card"><h3>Բոլոր բանաձևերը</h3><p>Այս թեմայում կա <b>7</b> formula card։</p><a class="soft-btn" href="formulas.html">Տեսնել formula library-ում</a></div>
+      </aside>
+    </section>
+    <section class="panel">
+      <div class="section-head"><div><span class="eyebrow">Full formula list</span><h2>Կոորդինատային երկրաչափություն — ամբողջ ցուցակը</h2></div><p>Ամեն քարտ ունի նաև կապ/բացատրություն, որպեսզի անգիր սովորելը չլինի կույր։</p></div>
+      <div class="mini-formula-grid dense"><article class="mini-formula-card"><h3>Երկու կետերի հեռավորություն</h3><div class="formula-line">AB = √((x₂−x₁)² + (y₂−y₁)²)</div><p>Կոորդինատային հարթությունում հատվածի երկարությունը գտնելու համար։</p><details open><summary>Կապ / որտեղից է գալիս</summary><p>Կետերի տարբերությունները կազմում են ուղղանկյուն եռանկյան էջեր, ուստի բանաձևը Պյութագորասից է։</p></details></article><article class="mini-formula-card"><h3>Հատվածի միջնակետ</h3><div class="formula-line">M = ((x₁+x₂)/2 ; (y₁+y₂)/2)</div><p>Երկու կետերի միջնակետ գտնելու համար։</p><details open><summary>Կապ / որտեղից է գալիս</summary><p>Միջնակետի կոորդինատները ծայրակետերի համապատասխան կոորդինատների միջին թվաբանականն են։</p></details></article><article class="mini-formula-card"><h3>Ուղղի թեքության գործակից</h3><div class="formula-line">k = (y₂−y₁)/(x₂−x₁)</div><p>Ուղղի հավասարում կազմելու և զուգահեռ/ուղղահայաց կապերը ստուգելու համար։</p><details open><summary>Կապ / որտեղից է գալիս</summary><p>k-ն ցույց է տալիս y-ի փոփոխությունը բաժանած x-ի փոփոխությանը։</p></details></article><article class="mini-formula-card"><h3>Ուղղի հավասարում</h3><div class="formula-line">y = kx + b</div><p>Ուղիղը կոորդինատային հարթությունում նկարագրելու համար։</p><details open><summary>Կապ / որտեղից է գալիս</summary><p>Ուղղի վրա y-ը x-ից կախված է գծային ձևով, իսկ k-ն նույնն է բոլոր կետերի համար։</p></details></article><article class="mini-formula-card"><h3>Զուգահեռ ուղիղներ</h3><div class="formula-line">k₁ = k₂</div><p>Ուղիղների զուգահեռությունը ստուգելու համար։</p><details open><summary>Կապ / որտեղից է գալիս</summary><p>Զուգահեռ ուղղները նույն թեքությունն ունեն։</p></details></article><article class="mini-formula-card"><h3>Ուղղահայաց ուղիղներ</h3><div class="formula-line">k₁·k₂ = −1</div><p>Ուղիղների ուղղահայացությունը ստուգելու համար։</p><details open><summary>Կապ / որտեղից է գալիս</summary><p>Ուղղահայաց ուղղների թեքությունները փոխադարձ հակադիր են։</p></details></article><article class="mini-formula-card"><h3>Շրջանագծի հավասարում</h3><div class="formula-line">(x−a)² + (y−b)² = r²</div><p>Կենտրոնով և շառավղով շրջանագիծ նկարագրելու համար։</p><details open><summary>Կապ / որտեղից է գալիս</summary><p>Շրջանագծի բոլոր կետերի հեռավորությունը կենտրոնից r է, ուստի հեռավորության բանաձևը քառակուսիացված է։</p></details></article></div>
+    </section>
+    
+  </main>
+  <div class="toast" id="toast">Պատրաստ է</div>
+  <script src="data/geometry-data.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
